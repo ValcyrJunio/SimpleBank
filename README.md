@@ -1,49 +1,46 @@
-# 🏦 SimpleBank
+# SimpleBank
 
-O **SimpleBank** é um sistema bancário em **Java** executado via linha de comando (terminal). O projeto foi desenvolvido com foco em **Programação Orientada a Objetos (POO)**, validação de regras de negócio e boas práticas de documentação em **Javadoc**.
+Sistema bancário simples desenvolvido em Java, criado com o objetivo de praticar conceitos de programação orientada a objetos, estruturas de controle e persistência de dados.
 
----
+## 🚧 Status do projeto
 
-## 🚀 Funcionalidades
+Em desenvolvimento.
 
-- 👤 **Cadastro de Usuário:** Criação de conta com nome, CPF e definição de senha.
-- 💰 **Consulta de Saldo:** Exibição do saldo disponível após validação de senha.
-- 💸 **Transferências via PIX:** Envio de valores para chaves PIX com verificação de saldo.
-- 💵 **Saque:** Operação de retirada de valores atualizando o saldo disponível.
+Atualmente, o projeto possui a estrutura básica do sistema bancário em Java e está passando pelo processo de implementação da integração com MySQL.
 
----
+## 🛠️ Tecnologias
 
-## 🛠️ Tecnologias Utilizadas
+* Java
+* MySQL
+* JDBC
+* Git / GitHub
 
-- **Linguagem:** Java
-- **Paradigma:** Orientação a Objetos
-- **Documentação:** Javadoc
-- **Entrada/Saída:** `java.util.Scanner` e `System.out.printf`
+## 📌 Funcionalidades
 
----
+* Cadastro de usuário
+* Criação e gerenciamento de conta
+* Consulta de saldo
+* Operações bancárias
+* Validação de usuário
+* Persistência de dados com MySQL *(em implementação)*
 
-## 📂 Estrutura do Projeto
+## 🗄️ Banco de dados
 
-```text
-SimpleBank/
-├── Banco.java     # Regras de negócio das operações (PIX e Saque)
-├── Conta.java     # Entidade que armazena saldo e senha
-├── Usuario.java   # Dados cadastrais do cliente
-└── Main.java      # Ponto de entrada e menu interativo no terminal
-⚙️ Como Executar
-Clone o repositório:
+O projeto utiliza MySQL para armazenar os dados dos usuários.
 
-Bash
-git clone [https://github.com/ValcyrJunio/SimpleBank](https://github.com/ValcyrJunio/SimpleBank)
-Navegue até a pasta do projeto:
+A classe `Conexao` será responsável pela conexão com o banco e pela inicialização das estruturas necessárias.
 
-Bash
-cd SimpleBank
-Compile os arquivos Java:
+## 📚 Objetivo
 
-Bash
-javac SimpleBank/*.java
-Execute a aplicação:
+Projeto desenvolvido para colocar em prática os conhecimentos adquiridos durante os estudos de Java e, posteriormente, evoluir para uma aplicação com persistência de dados e uma arquitetura mais próxima de projetos utilizados no mercado.
 
-Bash
-java SimpleBank.Main
+## 🔮 Próximos passos
+
+* [ ] Finalizar conexão Java + MySQL
+* [ ] Criar as tabelas automaticamente
+* [ ] Implementar cadastro de usuários no banco
+* [ ] Implementar login utilizando MySQL
+* [ ] Implementar persistência das contas
+* [ ] Implementar persistência das transações
+* [ ] Organizar o acesso ao banco utilizando DAO/Repository
+* [ ] Melhorar tratamento de exceções
