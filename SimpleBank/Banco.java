@@ -62,4 +62,11 @@ public class Banco {
             System.out.println("Saldo insuficiente para realizar o saque.");
         }
     }
+    public void depositar(double valor){
+        double saldoAtual = conta.getSaldo();
+        conta.setSaldo(saldoAtual + valor);
+        System.out.printf("Valor de R$ %.2f adicionado a sua conta.\n", valor);
+    }
+
+
 }
